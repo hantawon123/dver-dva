@@ -1,3 +1,5 @@
+<p align="right"><strong>KR</strong> | <a href="README.en.md">EN</a></p>
+
 # Dver·Dva
 
 **SSAFY 15기 구미 D109 · 디버(Dver) 기업연계 프로젝트**
@@ -32,9 +34,9 @@
 
 ### 🎬 시연 영상
 
-[![DVA 전화 택배 접수 영상 재생](assets/dva-intro-poster.jpg)](assets/dva-intro.mp4)
+**서비스 소개 · 54초**
 
-[서비스 소개 · 54초](assets/dva-intro.mp4) · [AI 전화 상담 PoC · 39초](assets/dva-call-demo.mp4)
+https://github.com/user-attachments/assets/ec853ec0-89d9-4a39-928c-7d1c80c8dfd4
 
 ### 🖥 관리자 웹
 
@@ -49,6 +51,9 @@
 | :---: | :---: | :---: |
 | <img src="assets/dva-admin-calls.jpg" width="260" alt="통화 이력과 분석 상태 필터"> | <img src="assets/dva-admin-personas.jpg" width="260" alt="AI 상담가의 목소리 선택, 수정 기록, 프롬프트"> | <img src="assets/dva-admin-stats.jpg" width="260" alt="접수 소요 시간과 응답 대기 통계"> |
 | 통화 이력과 녹취 | 목소리·버전·프롬프트 | 접수 시간과 응답 대기 |
+
+- **시나리오 시험** · AI 상담가 프롬프트를 통화에 반영하기 전, 가상 고객과 시나리오 10개를 음성으로 통화해 자동 판정합니다.
+- **통화 불만 판정** · 통화가 끝나면 고객 불만과 AI 응대 오류 5유형을 판정해 통화 상세와 통계에 보여 줍니다(고객 불만 정밀도 96%).
 
 ### 🤖 AI 상담 기술
 
@@ -127,10 +132,11 @@ Docker Compose에서 NestJS 모듈과 PostgreSQL을 함께 운영합니다. 관�
 
 ### 📱 통화 화면과 시연
 
-| 앱 통화 화면 | 음성 합성 비교 |
-| :---: | :---: |
-| <img src="assets/vomi-call.jpg" width="235" alt="VOMI 통화 화면의 대화 내역, 추천 답변, 직접 입력"> | [![VOMI 음성 합성 비교 영상 재생](assets/vomi-demo-poster.jpg)](assets/vomi-voice-demo.mp4) |
-| 대화 내역 · 추천 답변 · 직접 입력 | [비교 영상 · 13초](assets/vomi-voice-demo.mp4) |
+<img src="assets/vomi-call.jpg" width="235" alt="VOMI 통화 화면의 대화 내역, 추천 답변, 직접 입력">
+
+**음성 합성 비교 · 13초**
+
+https://github.com/user-attachments/assets/fae885d6-8131-4b5e-bf38-7e27e3afc403
 
 **같은 문장 듣기** · [원본 녹음](assets/vomi-original.wav) · [ElevenLabs](assets/vomi-elevenlabs.wav) · [OmniVoice + LoRA](assets/vomi-omnivoice.wav)
 
@@ -184,3 +190,4 @@ Docker Compose에서 NestJS 모듈과 PostgreSQL을 함께 운영합니다. 관�
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [유민국](https://github.com/jlkim909) | [김지우](https://github.com/Jiwoo-Kim0) | [신지환](https://github.com/jihwan4155) | [한태원](https://github.com/hantawon123) | [현승준](https://github.com/sejhyun13) | [이재훈](https://github.com/42JH) |
 | 팀장 · 백엔드<br>주문·결제 | 프론트엔드<br>UI/UX 설계, 홈 화면, AI 상담가 관리, 주문 접수·수정, 주소 검색, 기업·사원 관리, 결제 수단 설정, 관리자 권한, 로그인 세션 전환<br>AI 라이브 화면 | DVA 전화 상담<br>RAG 설계/평가<br>VOMI 온디바이스 AI| 백엔드·MSA·CI<br>VOMI 통화·음성 | DVA 대화 제어·Decision API<br>주소·모델 위임 | 관리자 웹<br>주문·FAQ·시나리오 |
+| 팀장 · 백엔드<br>주문·결제 | 관리자 웹<br>상담가 설정 | DVA 전화 상담<br>RAG 설계/평가<br>VOMI 온디바이스 AI| 백엔드·MSA·CI<br>VOMI 통화·음성 | DVA 대화 제어·Decision API<br>주소·모델 위임 | 프론트엔드 리드·UI 디자인·배포<br>시나리오 시험·불만 판정 |
